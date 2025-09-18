@@ -1,0 +1,12 @@
+flask
+pymongo
+yt-dlp
+google-generativeai
+faiss-cpu
+langchain-google-genai
+python-dotenv
+langchain
+langchain-community
+pandas
+numpy
+gunicorn
